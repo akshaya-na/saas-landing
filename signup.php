@@ -30,13 +30,13 @@ if(isset($_POST['submit'])) {
         $mail->isSMTP();
         $mail->Host       = 'smtp.gmail.com';       // Gmail SMTP server
         $mail->SMTPAuth   = true;
-        $mail->Username   = 'yourgmail@gmail.com';  // your Gmail
-        $mail->Password   = 'your-app-password';    // Gmail App Password
+        $mail->Username   = 'akshayanavukkarasan@gmail.com';  //  Gmail
+        $mail->Password   = 'my_saas_app_pass';    // Gmail App Password
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port       = 587;
 
         //Recipients
-        $mail->setFrom('yourgmail@gmail.com', 'Your SaaS App');
+        $mail->setFrom('akshayanavukkarasan@gmail.com', 'my_saas_app_pass');
         $mail->addAddress($email, $name);
 
         // Content
