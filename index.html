@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<form action="signup.php" method="POST">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaaS Landing Page</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <section class="landing">
+    <h1>Welcome to <span>Your SaaS Product</span></h1>
+    <p>Join our platform and experience the future of automation!</p>
+
+    <form action="signup.php" method="POST">
+      <input type="text" name="name" required>
+      <input type="email" name="email" required>
+      <input type="password" name="password" required>
+      <button type="submit" name="submit">Sign Up</button>
+    </form>
+
+    <div id="message"></div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
